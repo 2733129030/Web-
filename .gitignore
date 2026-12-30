@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.angular/
+*.log
+server/data/*.db
+server/data/*.db-*
+.env
+.DS_Store
+
+# 前端构建产物 / 独立运行版输出
+website/
+release/
+dist-standalone/
+sea-config.json
+*.exe
+
+# 运行时数据与临时测试目录
+data/
+server/data/
+data-test/
+.exe-test/
